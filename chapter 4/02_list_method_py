@@ -1,0 +1,44 @@
+# methods use for list
+
+# list is edited on every step so next code work on the previous code results
+genes = ["BRCA1", "TP53", "EGFR", "MYC" ]
+
+
+#to add at the end
+genes.append("TP58") #Append means add at the end of list
+print(genes)
+#output = ['BRCA1', 'TP53', 'EGFR', 'MYC', 'TP58']
+
+# to remove the specific item from list
+genes.remove("TP58") 
+print(genes)
+#output = ['BRCA1', 'TP53', 'EGFR', 'MYC']
+
+#to reverse the item of list 
+genes.reverse() #reverse the whole item of list
+print(genes)
+#output = ['MYC', 'EGFR', 'TP53', 'BRCA1']
+
+
+
+# to insert something in between the list
+genes.insert(2, 'DP53') # insert at index 2 
+print(genes)
+#output = ['MYC', 'EGFR', 'DP53', 'TP53', 'BRCA1']
+
+ 
+ # to pop out or remove 1 item from list 
+genes.pop(1) # inside the pop bracket we put the index of item which we wanna pop out from list
+print(genes)
+#output = ['MYC', 'DP53', 'TP53', 'BRCA1']
+
+
+
+
+# to count the items in list
+b = len(genes) # u can check like this too
+print(b) 
+# another way is :
+# print(len(genes)) it also count items
+#output = 4
+
