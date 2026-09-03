@@ -1,0 +1,162 @@
+# Practice Loops on genetics related data.
+
+#1. FOR loop on DNA sequence which seprete bases 
+#This is useful for examining each nucleotide individually.
+dna = "ATGCGTAC"
+
+for base in dna:
+    print(base)
+
+#it prints all the bases sepretely in line A then T then G ...........so on.
+
+
+#2. calculate GC content in sequence
+
+sequence = "ATTTAGACAGCAGCTAGCATGCCCGGTCADGTA"#
+
+Count = 0
+for base in sequence:
+    if(base == "G" or base == "C"):
+        Count = Count+1
+
+print("GC content:", Count)
+#output = GC content: 16
+
+#3. calcute "AT" content
+
+sequence = "ATATTAGACAGCAGCTAGCATGCCCGGTCADGTA"#
+count = 0
+for base in sequence:
+    if(base == "A" or base == "T"):
+        count = count +1
+print("AT content: " , count)
+
+
+#4. To find the position in mutation
+
+sequence = "ATATTAGACAGCAG"
+
+for position in range(len(sequence)):
+    print (position, sequence[position])
+
+
+
+#LOOP through multiple DNA sequence
+sequences = [
+    "ATGCGT",
+    "GCGCAA",
+    "ATATAT",
+    "GGCCGG"
+]
+for seq in sequences:
+    print(seq)
+# output = ATGCGT
+#          GCGCAA
+#          ATATAT
+#          GGCCGG
+
+
+#5. Calculate the length of each sequence
+
+for seq in sequences:
+   print(seq, "length", len(seq))
+#output = ATGCGT length 6
+        # GCGCAA length 6
+        # ATATAT length 6
+        # GGCCGG length 6
+
+
+# 6. Find sequences longer than 6 nucleotides
+
+sequences = [
+    "ATGCGT",
+    "GCGCAA",
+    "ATATATAT",
+    "GGCCGGAAA"
+]
+
+for seq in sequences:
+    if(len(seq) > 6):
+        print(seq)
+
+# output = ATATATAT
+#          GGCCGGAAA
+
+
+
+
+# 7. Calculate GC content for multiple sequences in percentage
+
+sequences = [
+    "ATGCGT",
+    "GCGCAA",
+    "ATATATAT",
+    "GGCCGG"
+]
+
+
+
+for seq in sequences:
+    
+    gc_count = 0
+    for base in sequence:
+        if(base == "G" or base == "C"):
+            gc_count = gc_count+1         
+
+    gc_content = gc_count/len(seq) * 100
+
+    print (seq, "GC_content: ", gc_count, "%")
+
+    
+#output = ATGCGT GC_content:  5 %
+#         GCGCAA GC_content:  5 %
+#         ATATATAT GC_content:  5 %
+#         GGCCGG GC_content:  5 %
+
+#Here you are using a nested loop:
+
+# Outer loop → goes through each DNA sequence.
+# Inner loop → goes through each nucleotide in that sequence.
+# This is a very important bioinformatics concept.
+
+
+#8. Count codons using a loop
+
+dna = "ATGAAATGCGTATAG"
+
+for i in range(0, len(dna), 3):
+    codon = dna[i:i+3]
+    print(codon)
+# output = ATG
+        #  AAA
+        #  TGC
+        #  GTA
+        #  TAG
+
+
+#9. find the position of start codons
+
+dna = "ATGCGTATGAAATAG"
+for i in range(0, len(dna)):
+    codon = dna[i:i+3]
+
+    if(codon == "ATG"):
+        print("start codon found at position:", i)
+
+# output = start codon found at position: 0
+# start codon found at position: 6
+
+#10. while loop example — DNA quality checking
+
+# seqs = [
+#     "ATGC",
+#     "ATGCGCTA",
+#     "AT",
+#     "GGCCGG"]
+# i = 0
+
+# while i < len(seqs):
+#     print("sequence: " , seqs[i])
+#     print("length: ", len(seqs[i]))
+    
+#     i=+1
